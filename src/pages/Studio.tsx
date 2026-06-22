@@ -141,7 +141,8 @@ export default function Studio() {
                 size="sm"
                 onClick={() => navigate("/dashboard")}
               >
-                <Save className="h-3.5 w-3.5" /> 草稿保存
+                <Save className="h-3.5 w-3.5 shrink-0" />
+                  <span className="whitespace-nowrap">草稿保存</span>
               </Button>
             </div>
           </div>
@@ -626,10 +627,12 @@ function Step4() {
             {renderProgress >= 100 && (
               <>
                 <Button variant="ghost" size="md">
-                  <Download className="h-4 w-4" /> 下载 MP4
+                  <Download className="h-4 w-4 shrink-0" />
+                  <span className="whitespace-nowrap">下载 MP4</span>
                 </Button>
                 <Button variant="ghost" size="md">
-                  <Download className="h-4 w-4" /> 下载 GIF
+                  <Download className="h-4 w-4 shrink-0" />
+                  <span className="whitespace-nowrap">下载 GIF</span>
                 </Button>
               </>
             )}

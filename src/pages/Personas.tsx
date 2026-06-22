@@ -199,12 +199,7 @@ export default function Personas() {
                   <p className="mt-2 text-sm text-bone-500">
                     试试清除筛选条件，或在 Studio 中自定义一个
                   </p>
-                  <Button
-                    variant="primary"
-                    size="sm"
-                    className="mt-4"
-                    to="/studio"
-                  >
+                  <Button variant="primary" size="sm" className="mt-4" to="/studio">
                     自定义数字人
                   </Button>
                 </div>

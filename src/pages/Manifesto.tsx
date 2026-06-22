@@ -128,8 +128,8 @@ export default function Manifesto() {
                     打开工作台
                   </Button>
                   <Button variant="ghost" to="/personas">
-                    <span>浏览形象库</span>
-                    <ArrowRight className="h-4 w-4" />
+                    <span className="whitespace-nowrap">浏览形象库</span>
+                    <ArrowRight className="h-4 w-4 shrink-0" />
                   </Button>
                 </div>
               </div>

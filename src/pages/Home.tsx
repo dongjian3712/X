@@ -70,7 +70,8 @@ export default function Home() {
                   立即创作
                 </Button>
                 <Button variant="ghost" size="lg" to="/personas">
-                  <Play className="h-4 w-4" /> 浏览形象库
+                  <Play className="h-4 w-4 shrink-0" />
+                  <span className="whitespace-nowrap">浏览形象库</span>
                 </Button>
                 <div className="ml-2 flex items-center gap-2 font-mono text-2xs uppercase tracking-[0.18em] text-bone-500">
                   <span className="h-px w-6 bg-bone-500" /> 免登录 · 60s 出片
