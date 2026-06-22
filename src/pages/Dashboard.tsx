@@ -75,7 +75,8 @@ export default function Dashboard() {
               </h1>
             </div>
             <Button variant="primary" withArrow to="/studio">
-              <Plus className="h-4 w-4" /> 新建项目
+              <Plus className="h-4 w-4 shrink-0" />
+              <span className="whitespace-nowrap">新建项目</span>
             </Button>
           </div>
 

@@ -189,9 +189,8 @@ export default function Studio() {
                 onClick={() => setStep((currentStep - 1) as StudioStep)}
                 disabled={currentStep === 1}
               >
-                <ArrowLeft className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
-                <span className="hidden xs:inline">上一步</span>
-                <span className="xs:hidden">←</span>
+                <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
+                <span className="hidden md:inline">上一步</span>
               </Button>
               {currentStep < 4 ? (
                 <Button
