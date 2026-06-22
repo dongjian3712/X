@@ -275,8 +275,8 @@ function PersonaDrawer({
         className="flex-1 bg-ink-950/70 backdrop-blur-sm"
         onClick={onClose}
       />
-      <aside className="relative h-full w-full max-w-[480px] overflow-y-auto bg-ink-800 shadow-2xl">
-        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-bone-700/40 bg-ink-800/95 px-6 py-4 backdrop-blur">
+      <aside className="relative h-full w-full max-w-full overflow-y-auto bg-ink-800 shadow-2xl sm:max-w-[480px]">
+        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-bone-700/40 bg-ink-800/95 px-4 py-4 backdrop-blur sm:px-6">
           <div className="font-mono text-2xs uppercase tracking-[0.22em] text-bone-500">
             Persona · {persona.index}
           </div>

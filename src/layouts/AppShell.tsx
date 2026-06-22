@@ -9,7 +9,7 @@ export default function AppShell({ children }: AppShellProps) {
   return (
     <div className="min-h-screen bg-ink-900 text-bone-100">
       <TopNav />
-      <div className="pt-[92px] md:pt-[124px]">
+      <div className="pt-[64px] sm:pt-[72px] lg:pt-[92px] xl:pt-[124px] pb-16 sm:pb-0">
         {children}
       </div>
       <SiteFooter />

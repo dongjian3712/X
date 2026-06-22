@@ -6,9 +6,9 @@ type Variant = "primary" | "ghost" | "coral" | "dark";
 type Size = "sm" | "md" | "lg";
 
 const sizeMap: Record<Size, string> = {
-  sm: "h-9 px-4 text-xs",
-  md: "h-11 px-5 text-sm",
-  lg: "h-14 px-7 text-base",
+  sm: "h-8 px-3 text-[11px] sm:h-9 sm:px-4 sm:text-xs",
+  md: "h-10 px-4 text-xs sm:h-11 sm:px-5 sm:text-sm",
+  lg: "h-12 px-5 text-sm sm:h-14 sm:px-7 sm:text-base",
 };
 
 const variantMap: Record<Variant, string> = {
@@ -20,7 +20,7 @@ const variantMap: Record<Variant, string> = {
 };
 
 const baseClass =
-  "group inline-flex items-center justify-center gap-2 rounded-pill font-mono uppercase tracking-[0.18em] transition focus-ring";
+  "group inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-pill font-mono uppercase tracking-[0.14em] sm:tracking-[0.18em] transition focus-ring whitespace-nowrap max-w-full";
 
 interface CommonProps {
   variant?: Variant;
@@ -57,17 +57,17 @@ export default function Button(props: ButtonProps) {
 
   const inner = (
     <>
-      <span>{children}</span>
+      <span className="truncate">{children}</span>
       {withArrow && (
         <ArrowRight
-          className="h-4 w-4 transition-transform group-hover:translate-x-1"
+          className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0 transition-transform group-hover:translate-x-0.5"
           aria-hidden
         />
       )}
     </>
   );
 
-  // 链接分支：to 必须存在
+  // 链接分支
   if ("to" in props && props.to !== undefined) {
     return (
       <Link to={props.to} className={cls}>
@@ -76,7 +76,7 @@ export default function Button(props: ButtonProps) {
     );
   }
 
-  // 按钮分支：剥离公共 props
+  // 按钮分支
   const buttonProps = props as CommonProps &
     React.ButtonHTMLAttributes<HTMLButtonElement>;
   const {
