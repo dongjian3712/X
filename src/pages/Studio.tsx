@@ -170,26 +170,28 @@ export default function Studio() {
           </div>
 
           {/* Footer nav */}
-          <div className="sticky bottom-4 z-30 flex items-center justify-between gap-3 rounded-pill border border-bone-700/40 bg-ink-800/95 px-4 py-3 backdrop-blur md:px-6">
-            <div className="flex items-center gap-3 font-mono text-2xs uppercase tracking-[0.18em] text-bone-400">
-              <span className="text-signal">{pad2(currentStep)}</span>
-              <span className="h-px w-4 bg-bone-500" />
-              {steps[currentStep - 1].label}
+          <div className="sticky bottom-4 z-30 flex items-center justify-between gap-2 sm:gap-3 rounded-pill border border-bone-700/40 bg-ink-800/95 px-3 sm:px-4 py-3 backdrop-blur">
+            <div className="hidden xs:flex items-center gap-3 font-mono text-2xs uppercase tracking-[0.14em] sm:tracking-[0.18em] text-bone-400 min-w-0">
+              <span className="text-signal shrink-0">{pad2(currentStep)}</span>
+              <span className="h-px w-3 sm:w-4 bg-bone-500 shrink-0" />
+              <span className="truncate">{steps[currentStep - 1].label}</span>
               {persona && (
                 <>
-                  <span className="h-px w-4 bg-bone-500" />
-                  <span>已选 · {persona.name}</span>
+                  <span className="h-px w-3 sm:w-4 bg-bone-500 shrink-0" />
+                  <span className="truncate">已选 · {persona.name}</span>
                 </>
               )}
             </div>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
               <Button
                 variant="ghost"
                 size="sm"
                 onClick={() => setStep((currentStep - 1) as StudioStep)}
                 disabled={currentStep === 1}
               >
-                <ArrowLeft className="h-3.5 w-3.5" /> 上一步
+                <ArrowLeft className="h-3 w-3 sm:h-3.5 sm:w-3.5" />
+                <span className="hidden xs:inline">上一步</span>
+                <span className="xs:hidden">←</span>
               </Button>
               {currentStep < 4 ? (
                 <Button
@@ -208,7 +210,7 @@ export default function Studio() {
                   withArrow
                   onClick={() => navigate("/dashboard")}
                 >
-                  前往作品库
+                  作品库
                 </Button>
               )}
             </div>

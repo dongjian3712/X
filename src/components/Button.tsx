@@ -20,7 +20,7 @@ const variantMap: Record<Variant, string> = {
 };
 
 const baseClass =
-  "group inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-pill font-mono uppercase tracking-[0.14em] sm:tracking-[0.18em] transition focus-ring whitespace-nowrap max-w-full";
+  "group inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-pill font-mono uppercase tracking-[0.14em] sm:tracking-[0.18em] transition focus-ring whitespace-nowrap flex-shrink-0";
 
 interface CommonProps {
   variant?: Variant;
@@ -57,7 +57,7 @@ export default function Button(props: ButtonProps) {
 
   const inner = (
     <>
-      <span className="truncate">{children}</span>
+      <span>{children}</span>
       {withArrow && (
         <ArrowRight
           className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0 transition-transform group-hover:translate-x-0.5"
